@@ -14,6 +14,8 @@ im gay af
 
 ᎒ Gender · Genderfluid
 
+I am **Black**, as in *African American*. Any hint of racism is an🚫 INSTANT BLOCK🚫! NO EXCEPTIONS- **my skin color is not your joke**.
+
 ∘₊✧──────✧₊∘
 
 ᎒ Likes · Art(digital and traditional), Roblox, Pony Town obv, videogames (I don't play many, but I watch people T^T )
